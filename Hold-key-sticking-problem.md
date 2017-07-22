@@ -1,0 +1,56 @@
+# Definition: the hold key _sticks_
+
+We say that the hold key _sticks_ when the user uses a built-in hotkey to switch to another tab and subsequently releases the hold key, but the current tab (and the rest of the tabs, generally) continues to act as if the hold key is pressed. The phenomenon was observed early on and its investigation was documented thoroughly in [#15](https://github.com/jchang504/keeptabs/issues/15), but a lot of wrong hypotheses have been proposed and disproved, so we created this page to hold the most current hypotheses and conclusions, minimal tests, and history of this surprisingly complex and annoying behavior.
+
+# Important properties of the sticking problem
+
+1. Its behavior varies by choice of hold key
+2. Its behavior varies by OS/version of Chrome (at least between Ubuntu Chrome vs. Mac OS X Chrome, observed so far)
+3. Its behavior is sometimes affected not just by the use pattern of the hold key, but the use of other keys as well; for this reason, tests and investigation should minimize keyboard use (open new tabs with the mouse, select an address with the mouse, etc.) as much as possible
+
+# Current hypothesis
+
+**Before you consider updating this section**, be sure to record your new findings/data and why previous hypotheses were wrong in the [history](#history) section.
+
+The hold key sticks when, after using a hotkey to switch to a different tab (either left-right navigation or tab close) and then releasing the hold key, the tab switched to fails to recognize a keyup event for the hold key due to browser rules applying to the particular history of previous key events on the tab. This general principle plays out in several different ways depending on the hold key and OS; see [minimal tests and results](#minimal-tests-and-results).
+
+TODO(jchang504): Add details from notes about the specific different hypotheses for Escape, Control, Cmd.
+
+# Minimal tests and results
+
+This is a useful minimal test to run which demonstrates the varying behavior of the problem with different hold keys and OS Chrome versions. Note carefully the warning in [properties](#important-properties-of-the-sticking-problem) to avoid extraneous keyboard use as much as possible when executing the test. Also be sure to **disable all other extensions** for consistency.
+
+0. Quit Chrome completely.
+1. Open Chrome.
+2. Go to https://www.google.com.
+3. Open a new tab; go to https://www.google.com in it as well.
+4. Press and hold the hold key.
+5. While still holding the hold key down, press [ to navigate to the left tab.
+6. Wait a few seconds, then release the hold key.
+7. **Results** (tested at commit [77185](https://github.com/jchang504/keeptabs/commit/7718531e2c9c5a193c72272034e089e2985c7a1e)):
+
+| Hold key | Mac OS X (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Ubuntu 16.04 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Windows TODO |
+| --- | --- | --- | --- |
+| Escape | Hold key gets stuck | WAI (not stuck) | ? |
+| Control | Hold key gets stuck | ? | ? |
+| Cmd/Windows key | WAI (not stuck) | ? | ? |
+
+8. (Optional additional step:) Press and hold the hold key; press ] to navigate to the right tab; wait a few seconds, then release the hold key. **Results**:
+
+| Mac OS X (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Ubuntu 16.04 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Windows TODO |
+| --- | --- | --- |
+| Escape | WAI (not stuck) | WAI (not stuck) | ? |
+| Control | WAI (not stuck) | ? | ? |
+| Cmd/Windows key | WAI (not stuck) | ? | ? |
+
+TODO(jchang504): Finish testing and fill in results. Maybe add other tests demonstrating the more complex behavior.
+
+# History
+
+The earliest recorded history of the problem and its investigation (before July 21, 2017) is on [#15](https://github.com/jchang504/keeptabs/issues/15), but note that most of the early hypotheses were wrong and the tests performed/data gathered were incomplete and misleading. Of course, reading through the history is still useful for getting a better understanding of the problem and what has already been tested and tried.
+
+**If you update this wiki page**, briefly describe any new findings and changes in hypotheses (particularly why the previous ones were wrong) in this section for the sake of having a complete history to aid in further investigation (in addition to updating the [current hypothesis](#current-hypothesis) of course).
+
+# How to explore further
+
+Note that since the hold key indicator visual overlay was introduced in [54c61](https://github.com/jchang504/keeptabs/commit/54c618346e6a59350f9a35301e64404d440bf66d), it's much easier to detect when the hold key has stuck, since the visual on any given tab indicates whether that tab currently considers the hold key to be pressed. (In fact, the hold key indicator was first conceived and implemented as a pseudo-solution to the sticking problem, when we had given up on finding a real solution.) Before you go plunging down the rabbit hole investigating this problem further, be sure you know its storied [history](#history) well and have taken note of the [properties](#important-properties-of-the-sticking-problem) that make its behavior so infuriatingly complex.
