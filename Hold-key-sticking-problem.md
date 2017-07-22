@@ -37,7 +37,7 @@ This is a useful minimal test to run which demonstrates the varying behavior of 
 
 8. (Optional additional step:) Press and hold the hold key; press ] to navigate to the right tab; wait a few seconds, then release the hold key. **Results**:
 
-| Mac OS X (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Ubuntu 16.04 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Windows TODO |
+| Hold key | Mac OS X (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Ubuntu 16.04 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Windows TODO |
 | --- | --- | --- | --- |
 | Escape | WAI (not stuck) | WAI (not stuck) | ? |
 | Control | WAI (not stuck) | ? | ? |
