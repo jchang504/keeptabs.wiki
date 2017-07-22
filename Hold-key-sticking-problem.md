@@ -29,23 +29,23 @@ This is a useful minimal test to run which demonstrates the varying behavior of 
 6. Wait a few seconds, then release the hold key.
 7. **Results** (tested at commit [77185](https://github.com/jchang504/keeptabs/commit/7718531e2c9c5a193c72272034e089e2985c7a1e)):
 
-| Hold key | Mac OS X (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Ubuntu 16.04 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Windows TODO |
+| Hold key | Mac OS X (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Ubuntu 16.04 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Windows 7 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) |
 | --- | --- | --- | --- |
-| Escape | Hold key gets stuck | WAI (not stuck) | ? |
-| Control | Hold key gets stuck | WAI (not stuck) | ? |
-| Option/alt | [Other bug](#option-bug-on-mac) | WAI (not stuck) | ? |
-| Cmd/Windows key | WAI (not stuck) | WAI (not stuck) | ? |
+| Escape | Hold key gets stuck | WAI (not stuck) | WAI (not stuck) |
+| Control | Hold key gets stuck | WAI (not stuck) | WAI (not stuck) |
+| Option/alt | N/A because of [bug](#option-bug-on-mac) | WAI (not stuck) | WAI (not stuck) |
+| Cmd/Windows key | WAI (not stuck) | WAI (not stuck) | WAI (not stuck) |
+| Context menu key (non-Mac only) | N/A | WAI (not stuck) | WAI (not stuck) |
 
 8. (Optional additional step:) Press and hold the hold key; press ] to navigate to the right tab; wait a few seconds, then release the hold key. **Results**:
 
-| Hold key | Mac OS X (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Ubuntu 16.04 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Windows TODO |
+| Hold key | Mac OS X (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Ubuntu 16.04 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Windows 7 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) |
 | --- | --- | --- | --- |
-| Escape | WAI (not stuck) | WAI (not stuck) | ? |
-| Control | WAI (not stuck) | WAI (not stuck) | ? |
-| Option/alt |  [Other bug](#option-bug-on-mac) | WAI (not stuck) | ? |
-| Cmd/Windows key | WAI (not stuck) | WAI (not stuck) | ? |
-
-TODO(jchang504): Finish testing and fill in results. Maybe add other tests demonstrating the more complex behavior.
+| Escape | WAI (not stuck) | WAI (not stuck) | WAI (not stuck) |
+| Control | WAI (not stuck) | WAI (not stuck) | WAI (not stuck) |
+| Option/alt | N/A because of [bug](#option-bug-on-mac) | WAI (not stuck) | WAI (not stuck) |
+| Cmd/Windows key | WAI (not stuck) | WAI (not stuck) | WAI (not stuck) |
+| Context menu key (non-Mac only) | N/A | WAI (not stuck) | WAI (not stuck) |
 
 ### Option bug on Mac
 
