@@ -32,18 +32,24 @@ This is a useful minimal test to run which demonstrates the varying behavior of 
 | Hold key | Mac OS X (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Ubuntu 16.04 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Windows TODO |
 | --- | --- | --- | --- |
 | Escape | Hold key gets stuck | WAI (not stuck) | ? |
-| Control | Hold key gets stuck | ? | ? |
-| Cmd/Windows key | WAI (not stuck) | ? | ? |
+| Control | Hold key gets stuck | WAI (not stuck) | ? |
+| Option/alt | [Other bug](#option-bug-on-mac) | WAI (not stuck) | ? |
+| Cmd/Windows key | WAI (not stuck) | WAI (not stuck) | ? |
 
 8. (Optional additional step:) Press and hold the hold key; press ] to navigate to the right tab; wait a few seconds, then release the hold key. **Results**:
 
 | Hold key | Mac OS X (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Ubuntu 16.04 (Chrome 59.0.3071.115 64-bit; JS V8 5.9.211.38) | Windows TODO |
 | --- | --- | --- | --- |
 | Escape | WAI (not stuck) | WAI (not stuck) | ? |
-| Control | WAI (not stuck) | ? | ? |
-| Cmd/Windows key | WAI (not stuck) | ? | ? |
+| Control | WAI (not stuck) | WAI (not stuck) | ? |
+| Option/alt |  [Other bug](#option-bug-on-mac) | WAI (not stuck) | ? |
+| Cmd/Windows key | WAI (not stuck) | WAI (not stuck) | ? |
 
 TODO(jchang504): Finish testing and fill in results. Maybe add other tests demonstrating the more complex behavior.
+
+### Option bug on Mac
+
+The original commit introducing hold key customization was only tested on Ubuntu before pushing, so we failed to realize that the option key as hold key on Mac actually doesn't work, because it causes the `e.key` value for any keys pressed with it to be different from their normal value (e.g. `a` becomes an accented character, etc.), including the built-in left-right nav hotkeys, so this test can't be performed with option as the hold key. This bug is documented in the discussion on [#1](https://github.com/jchang504/keeptabs/issues/1).
 
 # History
 
