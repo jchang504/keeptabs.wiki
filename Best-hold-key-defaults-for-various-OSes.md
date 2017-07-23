@@ -11,9 +11,24 @@ This page will be the central place for recording notes and problems with each o
 
 ## Control
 
+| Badness (1-3) | Problem | Solution |
+| --- | --- | --- |
+| 3 | Browser shortcuts are either overridden or have to be avoided as hotkeys (there's a lot: a, c, d, e, f, g, h, ... basically all the letters) | Unfixable |
+
 ## Alt
 
+| Badness (1-3) | Problem | Solution |
+| --- | --- | --- |
+| 3 | Alt+left shortcut for "back" is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
+| 2 | Alt+tab app switching leads to hold key stuck | TODO: Maybe cancel hold key when an invalid (non-alphabetic, non-built-in) key is presssed |
+| 1 | Alt+up/down shortcut for switching conversations on messenger.com is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
+| 1 | Alt+space opens the window menu | TODO |
+
 ## Meta (Windows key)
+
+| Badness (1-3) | Problem | Solution |
+| --- | --- | --- |
+| 3 | OS shortcut for "view desktop" (Windows+space) blocks built-in previous tab hotkey | Unfixable |
 
 # Mac
 
@@ -29,15 +44,15 @@ This page will be the central place for recording notes and problems with each o
 
 | Badness (1-3) | Problem | Solution |
 | --- | --- | --- |
-| 3 | Browser shortcuts are either overridden or have to be avoided as hotkeys (there's a lot: a, c, d, e, f, g, h, ... basically all the letters) | No dice :\ |
+| 3 | Browser shortcuts are either overridden or have to be avoided as hotkeys (there's a lot: a, c, d, e, f, g, h, ... basically all the letters) | Unfixable |
 
 ## Alt
 
 | Badness (1-3) | Problem | Solution |
 | --- | --- | --- |
-| 3 | Alt+left shortcut for "back" is blocked | TODO |
-| 2 | Ctrl+Alt+direction workspace switching leads to hold key stuck | TODO: Maybe cancel hold key when an invalid (non-alphabetic, non-built-in) key is presssed |
-| 1 | Alt+up/down shortcut for switching conversations on messenger.com is blocked | TODO |
+| 3 | Alt+left shortcut for "back" is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
+| 2 | Alt+tab app switching and Ctrl+Alt+direction workspace switching leads to hold key stuck | TODO: Maybe cancel hold key when an invalid (non-alphabetic, non-built-in) key is presssed |
+| 1 | Alt+up/down shortcut for switching conversations on messenger.com is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
 | 1 | Alt+space opens the window menu | Can disable in System Settings > Keyboard > Shortcuts > Windows: Disable the "Activate the window menu" shortcut by clicking the shortcut and hitting backspace |
 | 1 | Alt (tap) opens command launcher | Can disable in System Settings > Keyboard > Shortcuts > Launchers: Disable the "Key to show the HUD" shortcut by clicking the shortcut and hitting backspace |
 
@@ -45,5 +60,5 @@ This page will be the central place for recording notes and problems with each o
 
 | Badness (1-3) | Problem | Solution |
 | --- | --- | --- |
-| 3 | Some custom hotkeys trigger search (e.g. f, c -- seems related to certain file types e.g. files and folders, photos) | Not sure if this is fixable |
+| 3 | Some custom hotkeys trigger search (e.g. f, c -- seems related to certain file types e.g. files and folders, photos) | Probably unfixable |
 | 2 | Holding key causes shortcut reference to come up | Can disable with Unity Tweak Tool > Unity > Additional: Uncheck "Hold Super for keyboard shortcuts" |
