@@ -34,6 +34,25 @@ This page will be the central place for recording notes and problems with each o
 
 ## Control
 
+All Control hotkeys on macOS Sierra get properly blocked by our extension. Any hotkeys that involved more than just the control modifier key execute properly.
+
+**NOTE:** All of these listed Control hotkeys are properly blocked by our extension!
+
+| Hotkey | Function |
+| --- | --- |
+| Control-H | Delete the character to the left of the insertion point. Or use Delete. |
+| Control-D | Delete the character to the right of the insertion point. Or use Fn-Delete. |
+| Control-K | Delete the text between the insertion point and the end of the line or paragraph. |
+| Control-A | Move to the beginning of the line or paragraph. |
+| Control-E | Move to the end of a line or paragraph. |
+| Control-F | Move one character forward. |
+| Control-B | Move one character backward. |
+| Control-L | Center the cursor or selection in the visible area. |
+| Control-P | Move up one line. |
+| Control-N | Move down one line. |
+| Control-O | Insert a new line after the insertion point. |
+| Control-T | Swap the character behind the insertion point with the character in front of the insertion point. |
+
 ## Option
 
 ## Meta (Cmd)
