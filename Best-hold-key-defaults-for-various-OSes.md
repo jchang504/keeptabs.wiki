@@ -25,9 +25,11 @@ This page will be the central place for recording notes and problems with each o
 
 # Ubuntu
 
-TODO(jchang504): Test and fill in the rest.
-
 ## Control
+
+| Badness (1-3) | Problem | Solution |
+| --- | --- | --- |
+| 3 | Browser shortcuts are either overridden or have to be avoided as hotkeys (there's a lot: a, c, d, e, f, g, h, ... basically all the letters) | No dice :\ |
 
 ## Alt
 
@@ -40,3 +42,8 @@ TODO(jchang504): Test and fill in the rest.
 | 1 | Alt (tap) opens command launcher | Can disable in System Settings > Keyboard > Shortcuts > Launchers: Disable the "Key to show the HUD" shortcut by clicking the shortcut and hitting backspace |
 
 ## Meta (Windows key)
+
+| Badness (1-3) | Problem | Solution |
+| --- | --- | --- |
+| 3 | Some custom hotkeys trigger search (e.g. f, c -- seems related to certain file types e.g. files and folders, photos) | Not sure if this is fixable |
+| 2 | Holding key causes shortcut reference to come up | Can disable with Unity Tweak Tool > Unity > Additional: Uncheck "Hold Super for keyboard shortcuts" |
