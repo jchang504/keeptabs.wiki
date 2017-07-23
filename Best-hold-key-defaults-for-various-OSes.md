@@ -20,7 +20,7 @@ This page will be the central place for recording notes and problems with each o
 | Badness (1-3) | Problem | Solution |
 | --- | --- | --- |
 | 3 | Alt+left shortcut for "back" is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
-| 2 | Alt+tab app switching leads to hold key stuck | TODO: Maybe cancel hold key when an invalid (non-alphabetic, non-built-in) key is presssed |
+| 2 | Alt+tab app switching leads to hold key stuck | TODO: Maybe cancel hold key when an invalid (non-alphabetic, non-built-in) key is pressed |
 | 2 | Alt+space opens the window menu, causes hold key to get stuck | Cleared by tapping alt again; or can be disabled with [AutoHotkey](https://autohotkey.com/) |
 | 1 | Alt+up/down shortcut for switching conversations on messenger.com is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
 
@@ -51,7 +51,7 @@ This page will be the central place for recording notes and problems with each o
 | Badness (1-3) | Problem | Solution |
 | --- | --- | --- |
 | 3 | Alt+left shortcut for "back" is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
-| 2 | Alt+tab app switching and Ctrl+Alt+direction workspace switching leads to hold key stuck | TODO: Maybe cancel hold key when an invalid (non-alphabetic, non-built-in) key is presssed |
+| 2 | Alt+tab app switching and Ctrl+Alt+direction workspace switching leads to hold key stuck | TODO: Maybe cancel hold key when an invalid (non-alphabetic, non-built-in) key is pressed |
 | 1 | Alt+up/down shortcut for switching conversations on messenger.com is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
 | 1 | Alt+space opens the window menu | Can disable in System Settings > Keyboard > Shortcuts > Windows: Disable the "Activate the window menu" shortcut by clicking the shortcut and hitting backspace |
 | 1 | Alt (tap) opens command launcher | Can disable in System Settings > Keyboard > Shortcuts > Launchers: Disable the "Key to show the HUD" shortcut by clicking the shortcut and hitting backspace |
