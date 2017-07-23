@@ -21,14 +21,14 @@ This page will be the central place for recording notes and problems with each o
 | --- | --- | --- |
 | 3 | Alt+left shortcut for "back" is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
 | 2 | Alt+tab app switching leads to hold key stuck | TODO: Maybe cancel hold key when an invalid (non-alphabetic, non-built-in) key is presssed |
+| 2 | Alt+space opens the window menu, causes hold key to get stuck | Cleared by tapping alt again; or can be disabled with [AutoHotkey](https://autohotkey.com/) |
 | 1 | Alt+up/down shortcut for switching conversations on messenger.com is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
-| 1 | Alt+space opens the window menu | TODO |
 
 ## Meta (Windows key)
 
 | Badness (1-3) | Problem | Solution |
 | --- | --- | --- |
-| 3 | OS shortcut for "view desktop" (Windows+space) blocks built-in previous tab hotkey | Unfixable |
+| 3 | OS shortcut for "view desktop" (Windows+space) blocks built-in previous tab hotkey | Can be disabled with [AutoHotkey](https://autohotkey.com/) |
 
 # Mac
 
