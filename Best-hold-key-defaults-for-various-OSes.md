@@ -34,7 +34,7 @@ This page will be the central place for recording notes and problems with each o
 
 ## Control
 
-All Control hotkeys on macOS Sierra get properly blocked by our extension. Any hotkeys that involved more than just the control modifier key execute properly.
+All Control shortcuts on Mac OS Sierra get properly blocked by our extension. Any shortcuts that involve more than just the Control modifier key execute properly.
 
 **NOTE:** All of these listed Control hotkeys are properly blocked by our extension!
 
@@ -53,9 +53,21 @@ All Control hotkeys on macOS Sierra get properly blocked by our extension. Any h
 | Control-O | Insert a new line after the insertion point. |
 | Control-T | Swap the character behind the insertion point with the character in front of the insertion point. |
 
+| Badness (1-3) | Problem | Solution |
+| --- | --- | --- |
+| 2 | Control+arrow desktop switching leads to hold key stuck | TODO: Could release hold key on window change (including switch to no-window, i.e. not focused on a Chrome window); would be the same pattern of behavior as when the user uses a built-in hotkey |
+
 ## Option
 
+| Badness (1-3) | Problem | Solution |
+| --- | --- | --- |
+| 2 | Some letters (e, i, o) with option still cause text entry because of weird special characters stuff | Probably unfixable; user would just have to avoid using those as hotkeys (or we block them in options) |
+
 ## Meta (Cmd)
+
+| Badness (1-3) | Problem | Solution |
+| --- | --- | --- |
+| 3 | Browser shortcuts are either overridden or have to be avoided as hotkeys (there's a lot: a, c, d, e, f, g, h, ... basically all the letters) | Unfixable |
 
 # Ubuntu
 
@@ -70,7 +82,7 @@ All Control hotkeys on macOS Sierra get properly blocked by our extension. Any h
 | Badness (1-3) | Problem | Solution |
 | --- | --- | --- |
 | 3 | Alt+left shortcut for "back" is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
-| 2 | Alt+tab app switching and Ctrl+Alt+direction workspace switching leads to hold key stuck | TODO: Maybe cancel hold key when an invalid (non-alphabetic, non-built-in) key is pressed |
+| 2 | Alt+tab app switching and Ctrl+Alt+direction workspace switching leads to hold key stuck | TODO: Could release hold key on window change (including switch to no-window, i.e. not focused on a Chrome window); would be the same pattern of behavior as when the user uses a built-in hotkey |
 | 1 | Alt+up/down shortcut for switching conversations on messenger.com is blocked | TODO: Maybe don't block keydown events for non-alphabetic, non-built-in keys |
 | 1 | Alt+space opens the window menu | Can disable in System Settings > Keyboard > Shortcuts > Windows: Disable the "Activate the window menu" shortcut by clicking the shortcut and hitting backspace |
 | 1 | Alt (tap) opens command launcher | Can disable in System Settings > Keyboard > Shortcuts > Launchers: Disable the "Key to show the HUD" shortcut by clicking the shortcut and hitting backspace |
