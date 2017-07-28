@@ -21,8 +21,6 @@ This page will be the central place for recording notes and problems with each o
 | --- | --- | --- |
 | 2 | Alt+tab app switching leads to hold key stuck | Release hold key on window change; for Windows, this at least prevents getting stuck when switching to another Chrome window; TODO: unfortunately, it doesn't work when switching to other apps |
 | 2 | Alt+space opens the window menu, causes hold key to get stuck | Cleared by tapping alt again; or can be disabled with [AutoHotkey](https://autohotkey.com/) |
-| 1 | Alt+left shortcut for "back" is blocked | Don't block keydown events for non-alphabetic, non-built-in keys |
-| 1 | Alt+up/down shortcut for switching conversations on messenger.com is blocked | Don't block keydown events for non-alphabetic, non-built-in keys |
 
 ## Meta (Windows key)
 
@@ -82,8 +80,6 @@ All Control shortcuts on Mac OS Sierra get properly blocked by our extension. An
 | Badness (1-3) | Problem | Solution |
 | --- | --- | --- |
 | 2 | Alt+tab app switching, Ctrl+Alt+direction workspace switching, and Ctrl+Alt+L (lock screen) leads to hold key stuck | Release hold key on window change (including switch to `WINDOW_ID_NONE`, i.e. not focused on a Chrome window); this matches the behavior of using a built-in hotkey; TODO: for workspace switching, it only seems to work when switching to another workspace with a Chrome window focused |
-| 1 | Alt+left shortcut for "back" is blocked | Don't block keydown events for non-alphabetic, non-built-in keys |
-| 1 | Alt+up/down shortcut for switching conversations on messenger.com is blocked | Don't block keydown events for non-alphabetic, non-built-in keys |
 | 1 | Alt+space opens the window menu | Can disable in System Settings > Keyboard > Shortcuts > Windows: Disable the "Activate the window menu" shortcut by clicking the shortcut and hitting backspace |
 | 1 | Alt (tap) opens command launcher | Can disable in System Settings > Keyboard > Shortcuts > Launchers: Disable the "Key to show the HUD" shortcut by clicking the shortcut and hitting backspace |
 
